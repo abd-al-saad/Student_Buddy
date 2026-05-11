@@ -1,0 +1,6 @@
+se222,sunday,23:20,OOP
+se111,sunday,23:25,computer
+sdasf,sunday,23:26,dsad
+sew1123,sunday,23:30,dasd
+se222,Friday,10:21,OOP
+sw221,Saturday,10:23,sdadfg
